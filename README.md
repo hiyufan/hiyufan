@@ -15,9 +15,9 @@ I like saving pictures in full resolution.
 
 **[求原图](https://github.com/hiyufan/shizhen)** 下载原图和视频，[ynvan.com](https://ynvan.com)
 
-**[alcedo](https://github.com/hiyufan/alcedo)** 视频解析库，Rust 写的
+**[alcedo](https://github.com/hiyufan/alcedo)** 求原图解析器的 Rust 版
 
-**[eposctl](https://github.com/hiyufan/eposctl)** EPOS Gaming Suite 的开源替代，Windows 用
+**[eposctl](https://github.com/hiyufan/eposctl)** EPOS Gaming Suite 的开源替代
 
 <img src="assets/rust.gif" width="100%" alt="Rewriting in Rust" />
 
