@@ -13,15 +13,13 @@ I like saving pictures in full resolution.
 
 <img src="assets/fire.gif" width="100%" alt="" />
 
-**[求原图](https://github.com/hiyufan/shizhen)** 贴个链接，下载原图和视频 → [ynvan.com](https://ynvan.com)
+**[求原图](https://github.com/hiyufan/shizhen)** 下载原图和视频，[ynvan.com](https://ynvan.com)
 
-**[alcedo](https://github.com/hiyufan/alcedo)** 解析 35 个视频平台的 Rust 库
+**[alcedo](https://github.com/hiyufan/alcedo)** 视频解析库，Rust 写的
 
-**[eposctl](https://github.com/hiyufan/eposctl)** EPOS Gaming Suite 停更了，那就用 Rust 重写一个
+**[eposctl](https://github.com/hiyufan/eposctl)** EPOS Gaming Suite 的开源替代，Windows 用
 
 <img src="assets/rust.gif" width="100%" alt="Rewriting in Rust" />
-
-也给别人修 bug
 
 [Apache TVM](https://github.com/apache/tvm) [#20818](https://github.com/apache/tvm/pull/20818) [#20816](https://github.com/apache/tvm/pull/20816) [#20815](https://github.com/apache/tvm/pull/20815) [#20255](https://github.com/apache/tvm/pull/20255) [#20254](https://github.com/apache/tvm/pull/20254) [#20245](https://github.com/apache/tvm/pull/20245)
 
