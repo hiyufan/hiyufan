@@ -12,7 +12,7 @@ I like saving pictures in full resolution.
 
 <img src="assets/fire.gif" width="100%" alt="" />
 
-**[求原图](https://github.com/hiyufan/shizhen)** 下载原图和视频，this -> https://ynvan.com
+**[求原图](https://github.com/hiyufan/shizhen)** 下载原图和视频，this <img src="assets/arrow.gif" height="16" alt="->" /> https://ynvan.com
 
 **[alcedo](https://github.com/hiyufan/alcedo)** 求原图解析器的 Rust 版
 
