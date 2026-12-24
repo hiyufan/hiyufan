@@ -4,7 +4,7 @@
 
 <img src="assets/cat.gif" alt="一只在敲代码的猫" />
 
-I like neural nets and full-stack apps.
+I like saving pictures in full resolution.
 
 <img src="assets/btn-rust.gif" alt="Rust" />
 <img src="assets/btn-go.gif" alt="Go" />
