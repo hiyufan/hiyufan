@@ -7,7 +7,6 @@
 I like saving pictures in full resolution.
 
 <img src="assets/btn-rust.gif" alt="Rust" />
-<img src="assets/btn-go.gif" alt="Go" />
 <img src="assets/btn-python.gif" alt="Python" />
 <img src="assets/btn-typescript.gif" alt="TypeScript" />
 
