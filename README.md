@@ -4,7 +4,7 @@
 
 <img src="assets/cat.gif" alt="一只在敲代码的猫" />
 
-学 AI 的，平时写全栈
+I like neural nets and full-stack apps.
 
 <img src="assets/btn-rust.gif" alt="Rust" />
 <img src="assets/btn-go.gif" alt="Go" />
