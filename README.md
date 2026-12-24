@@ -17,11 +17,11 @@ I like saving pictures in full resolution.
 
 **[alcedo](https://github.com/hiyufan/alcedo)** 解析 35 个视频平台的 Rust 库
 
-**[eposctl](https://github.com/hiyufan/eposctl)** EPOS Gaming Suite 停更了，用这个
+**[eposctl](https://github.com/hiyufan/eposctl)** EPOS Gaming Suite 停更了，那就用 Rust 重写一个
 
 **[edubridge](https://github.com/hiyufan/edubridge)** 高校教务系统中间件
 
-<img src="assets/construction.gif" width="100%" alt="Under construction" />
+<img src="assets/rust.gif" width="100%" alt="Rewriting in Rust" />
 
 也给别人修 bug
 
