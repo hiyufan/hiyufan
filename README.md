@@ -1,4 +1,17 @@
-# Yufan
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4FC08D,100:2F80ED&height=200&section=header&text=Hi%20there,%20I%27m%20Yufan&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=AI%20student%20%C2%B7%20Full-stack%20developer&descSize=18&descAlignY=56&animation=fadeIn" width="100%" alt="header" />
+
+<div align="center">
+
+<a href="https://github.com/hiyufan">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=2F9E6E&center=true&vCenter=true&width=560&lines=AI+student;Full-stack+developer;Rust+%C2%B7+Go+%C2%B7+Python+%C2%B7+TypeScript;Contributor+to+Apache+TVM+%26+kornia" alt="Typing SVG" />
+</a>
+
+<img src="https://skillicons.dev/icons?i=rust,go,py,ts,vue,react,pytorch,fastapi,docker,linux,git&perline=11" alt="skills" />
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=hiyufan&label=Profile%20views&color=4FC08D&style=flat-square" alt="profile views" />
+
+</div>
 
 人工智能专业在读，平时主要做全栈开发，前端后端都写。最近在学 RAG 和 LLM 推理引擎（vLLM、SGLang）。
 
@@ -26,3 +39,15 @@ AI student, mostly doing full-stack development. Email me at [hi@oiya.net](mailt
 
 - [#4140](https://github.com/kornia/kornia/pull/4140) `resize` / `rescale` 输出尺寸为零时报 `ZeroDivisionError`
 - [#4143](https://github.com/kornia/kornia/pull/4143) `kornia.core` 和 `kornia.color` 的 `import *` 报错
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hiyufan/hiyufan/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hiyufan/hiyufan/output/github-snake.svg" />
+  <img alt="contribution snake animation" src="https://raw.githubusercontent.com/hiyufan/hiyufan/output/github-snake.svg" />
+</picture>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4FC08D,100:2F80ED&height=110&section=footer" width="100%" alt="footer" />
